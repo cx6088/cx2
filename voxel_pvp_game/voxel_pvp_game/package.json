@@ -1,0 +1,14 @@
+{
+  "name": "voxel-pvp-sandbox",
+  "version": "1.0.0",
+  "description": "Minecraft-ish 3D voxel sandbox with singleplayer and multiplayer PvP starter code.",
+  "type": "module",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.18.0"
+  }
+}

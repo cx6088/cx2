@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voxel PvP Sandbox</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game"></div>
+
+  <div id="crosshair">+</div>
+
+  <div id="hud">
+    <div class="bar-wrap"><div id="hpBar"></div></div>
+    <div id="hpText">HP: 100 / 100</div>
+    <div id="modeText">Mode: Connecting...</div>
+    <div id="weaponText">Weapon: Sword</div>
+    <div id="blockText">Block: Grass</div>
+    <div id="pvpText">PvP: ON</div>
+    <div id="playersText">Players: 1</div>
+  </div>
+
+  <div id="help">
+    <b>Voxel PvP Sandbox</b><br />
+    Click to lock mouse<br />
+    WASD move | Space jump | Shift sprint<br />
+    Left click break/attack | Right click place<br />
+    1/2/3 block | Q sword | E bow | P PvP | R respawn | M reconnect
+  </div>
+
+  <div id="deathScreen" class="hidden">
+    <h1>You died</h1>
+    <p>Press R to respawn</p>
+  </div>
+
+  <script type="module" src="client.js"></script>
+</body>
+</html>
